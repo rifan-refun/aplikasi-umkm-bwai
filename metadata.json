@@ -1,0 +1,6 @@
+{
+  "name": "Catat Kas UMKM",
+  "description": "Alat pencatatan arus kas cerdas untuk UMKM dengan input baris tunggal bertenaga AI, numpad draf kasir, simulasi interaktif WA Bot, pintasan transaksi, dan auto-rekap kasir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
